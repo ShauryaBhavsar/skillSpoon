@@ -1,0 +1,6 @@
+{
+  "/delivery/page": "app/delivery/page.js",
+  "/page": "app/page.js",
+  "/restaurant-info/page": "app/restaurant-info/page.js",
+  "/admin/restaurant-login/page": "app/admin/restaurant-login/page.js"
+}
